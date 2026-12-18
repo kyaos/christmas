@@ -1,0 +1,9 @@
+.brand-mark{display:inline-block;width:48px;aspect-ratio:108/84;background:url(brand.png) 40.48% 36.36% / 138.889% auto no-repeat;flex:none}
+.seal:before{content:'';position:absolute;inset:10%;border-radius:50%;background:#fffdf5;box-shadow:0 0 0 1px #a37332,inset 0 1px 5px #7c4d1950}
+.seal .brand-mark{position:relative;width:56%}
+main footer:before{display:none}
+main footer .brand-mark{display:block;margin:0 auto 9px;width:42px}
+header .brand-mark{width:38px;margin-right:12px;vertical-align:middle}
+main footer .brand-mark{position:relative;isolation:isolate;margin:30px auto 20px}
+
+main footer .brand-mark:before{content:"";position:absolute;inset:-11px -6px;z-index:-1;background:#fffdf5;border-radius:50%;box-shadow:0 0 0 2px #dcaf60}main footer .brand-mark:after{content:"";position:absolute;inset:0;background:inherit}
